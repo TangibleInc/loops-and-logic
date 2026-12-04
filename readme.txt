@@ -1,5 +1,5 @@
 === Tangible: Loops & Logic ===
-Stable tag: 4.3.4
+Stable tag: 4.3.5
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
@@ -150,6 +150,14 @@ Everything will work with themes built according to WordPress standards.
 
 
 == Changelog ==
+
+= 4.3.5 =
+
+Release Date: 2026-12-04
+
+- Security:
+  - Ajax: Logic - Use hash to validate requests and do not render values (CVE-2026-141050)
+  - Update internal dependencies
 
 = 4.3.4 =
 
